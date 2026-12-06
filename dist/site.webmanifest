@@ -1,0 +1,21 @@
+{
+  "name": "QEdit Pro — Code & Text Studio for Android",
+  "short_name": "QEdit Pro",
+  "description": "High-performance Android code editor & IDE with 255 syntax languages, 35 compiler runtimes, 200 MB streaming engine, on-device Git, and zero tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080F0D",
+  "theme_color": "#0D1513",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
