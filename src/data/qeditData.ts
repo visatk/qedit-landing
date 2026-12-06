@@ -34,9 +34,9 @@ export const QEDIT_RELEASE = {
   apkDownloadUrl: '/downloads/QEdit-Pro-v1.12.14-release.apk',
   apkSha256: 'ce3ec0a6e29e3e5d773e1b76f52f8b4f752aacdd538563dfb73eec0074376068',
   certSha256: '75:F3:91:7A:C9:56:14:2A:3D:3D:69:57:7D:24:9B:5F:FE:40:7F:4D:42:88:04:1A:03:A0:03:DE:F3:E1:AA:A7',
-  githubUrl: 'https://github.com/visatk/QEdit',
+  githubUrl: 'https://t.me/digitalcloudsoft',
   telegramUrl: 'https://t.me/drkingbd',
-  siteUrl: 'https://qeditpro.drkingbd.com',
+  siteUrl: 'https://qedit.pages.dev',
   effectiveDate: 'December 6, 2026',
 } as const;
 
